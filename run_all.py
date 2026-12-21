@@ -63,6 +63,12 @@ def main():
     os.makedirs("results/tables", exist_ok=True)
     pd.DataFrame(rows).to_csv("results/tables/metrics.csv", index=False)
     print(pd.DataFrame(rows).groupby(["method", "ratio"]).mean(numeric_only=True))
+    if not a.image:                              # full run: ablation, grids and survey material
+        from src import ablation, figures, survey
+        centers = json.load(open("data/mask_centers.json")) if os.path.exists("data/mask_centers.json") else {}
+        ablation.run(centers)
+        figures.make_all(RATIOS)
+        survey.make(RATIOS)
 
 
 if __name__ == "__main__":

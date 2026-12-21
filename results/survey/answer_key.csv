@@ -1,0 +1,14 @@
+question,image,ratio,A,B,C
+Q01,01,0.1,lama,telea,sd_inpaint
+Q02,02,0.25,sd_inpaint,lama,telea
+Q03,03,0.4,lama,sd_inpaint,telea
+Q04,05,0.1,lama,sd_inpaint,telea
+Q05,06,0.25,lama,telea,sd_inpaint
+Q06,08,0.4,telea,lama,sd_inpaint
+Q07,10,0.1,lama,sd_inpaint,telea
+Q08,11,0.25,lama,sd_inpaint,telea
+Q09,12,0.4,lama,sd_inpaint,telea
+Q10,13,0.1,lama,telea,sd_inpaint
+Q11,19,0.25,telea,lama,sd_inpaint
+Q12,20,0.4,sd_inpaint,lama,telea
+Q13,21,0.1,telea,lama,sd_inpaint
