@@ -1,0 +1,11 @@
+{
+  "_note": "Mask centre per image as [row, column] fractions of the 512x512 image. Chosen on purpose: texture (foliage, bedspread, curtain) or structure (bridge, door frame). Images not listed use the centre. The same centre is used for 10%, 25% and 40%.",
+  "03": [0.72, 0.5],
+  "05": [0.35, 0.3],
+  "06": [0.3, 0.5],
+  "11": [0.5, 0.72],
+  "12": [0.35, 0.5],
+  "13": [0.55, 0.15],
+  "20": [0.3, 0.5],
+  "21": [0.4, 0.5]
+}

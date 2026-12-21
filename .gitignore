@@ -8,3 +8,4 @@ weights/
 *.safetensors
 results/outputs/
 .ipynb_checkpoints/
+.vscode/
