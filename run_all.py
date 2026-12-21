@@ -18,13 +18,17 @@ def colab_time(method, name, ratio):
     p = "results/tables/colab_times.csv"          # written by the Colab notebook
     if not os.path.exists(p):
         return np.nan
-    d = pd.read_csv(p)
+    d = pd.read_csv(p, dtype={"image": str})          # keep "01" as text, otherwise it becomes 1 and never matches
     r = d[(d.method == method) & (d.image == name) & (abs(d.ratio - ratio) < 1e-6)]
     return float(r.time_s.iloc[0]) if len(r) else np.nan
 
 
 def run_one(img, mask, name, ratio, rows):
     damaged = damage(img, mask)
+    tag = f"{name}_{int(round(ratio*100))}"
+    os.makedirs("data/masks", exist_ok=True); os.makedirs("data/damaged", exist_ok=True)
+    cv2.imwrite(f"data/masks/{tag}.png", mask)          # saved for the survey, grids and demo mode
+    cv2.imwrite(f"data/damaged/{tag}.png", damaged)
     outs = {}
     out, t = timed(telea, damaged, mask)
     outs["telea"] = (out, t)
