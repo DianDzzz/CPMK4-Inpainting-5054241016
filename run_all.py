@@ -69,6 +69,8 @@ def main():
         ablation.run(centers)
         figures.make_all(RATIOS)
         survey.make(RATIOS)
+        from src import survey_tally
+        survey_tally.run()                   # counts the votes in data/respondents/*.csv, if present
 
 
 if __name__ == "__main__":
