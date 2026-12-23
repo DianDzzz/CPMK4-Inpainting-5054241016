@@ -73,7 +73,7 @@ All numbers are measured inside the mask, mean over 13 images (PSNR in dB, highe
 | 25% | LaMa | 16.18 | 0.439 | 0.427 | 0.347 |
 | 25% | SD | 15.01 | 0.374 | 0.394 | 7.773 |
 | 40% | Telea | 13.89 | 0.443 | 0.676 | 0.176 |
-| 40% | LaMa | 15.14 | 0.438 | 0.503 | 0.146 |
+| 40% | LaMa | 15.13 | 0.438 | 0.503 | 0.146 |
 | 40% | SD | 13.64 | 0.360 | 0.461 | 7.801 |
 
 Telea ran on my laptop CPU; LaMa and Stable Diffusion ran on a Colab T4.
